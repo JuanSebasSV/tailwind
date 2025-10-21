@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="./dist/output.css" rel="stylesheet" />
+  <title>Practice 10</title>
+</head>
+<body class="relative flex flex-col items-center justify-center min-h-screen overflow-hidden text-white bg-black">
+  <main id="content" class="px-6 text-center">
+    <div class="p-6 mx-auto text-center text-black bg-white rounded-lg shadow-2xl w-80">
+      <h2 class="mb-3 text-2xl font-bold">Contenedor centrado</h2>
+      <p class="text-neutral-700">Este bloque está centrado en la pantalla con márgenes automáticos y ancho fijo.</p>
+    </div>
+  </main>
+
+  <nav class="z-30 flex items-center gap-4 mt-10">
+    <button id="prevBtn" class="px-4 py-2 transition transform rounded-lg shadow-lg bg-gradient-to-r from-indigo-600 to-purple-600 hover:scale-105">Anterior</button>
+    <select id="exerciseSelect" class="px-3 py-2 text-white border rounded bg-neutral-900 border-neutral-700"></select>
+    <button id="nextBtn" class="px-4 py-2 transition transform rounded-lg shadow-lg bg-gradient-to-r from-purple-600 to-pink-600 hover:scale-105">Siguiente</button>
+  </nav>
+
+  <script src="./main.js"></script>
+</body>
+</html>

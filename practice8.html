@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="./dist/output.css" rel="stylesheet" />
+  <title>Practice 8</title>
+</head>
+<body class="relative flex flex-col items-center justify-center min-h-screen overflow-hidden text-white bg-black">
+  <main id="content" class="px-6 text-center">
+    <div class="bg-white text-black p-8 rounded-2xl shadow-2xl shadow-blue-300 max-w-sm mx-auto transform transition hover:scale-[1.02]">
+      <h3 class="mb-2 text-2xl font-bold">Tarjeta Básica</h3>
+      <p class="text-neutral-700">Esta es una tarjeta simple.</p>
+    </div>
+  </main>
+
+  <nav class="z-30 flex items-center gap-4 mt-10">
+    <button id="prevBtn" class="px-4 py-2 transition transform rounded-lg shadow-lg bg-gradient-to-r from-indigo-600 to-purple-600 hover:scale-105">Anterior</button>
+    <select id="exerciseSelect" class="px-3 py-2 text-white border rounded bg-neutral-900 border-neutral-700"></select>
+    <button id="nextBtn" class="px-4 py-2 transition transform rounded-lg shadow-lg bg-gradient-to-r from-purple-600 to-pink-600 hover:scale-105">Siguiente</button>
+  </nav>
+
+  <script src="./main.js"></script>
+</body>
+</html>

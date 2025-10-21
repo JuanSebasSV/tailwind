@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="./dist/output.css" rel="stylesheet" />
+  <title>Practice 6</title>
+</head>
+<body class="bg-black text-white min-h-screen flex flex-col items-center justify-center relative overflow-hidden">
+  <main id="content" class="text-center px-6">
+    <div class="bg-gray-400 text-white text-xl font-semibold p-8 rounded-lg shadow-2xl shadow-blue-300 max-w-lg mx-auto">
+      Texto con fondo gris y sombra
+    </div>
+  </main>
+
+  <nav class="mt-10 flex items-center gap-4 z-30">
+    <button id="prevBtn" class="px-4 py-2 rounded-lg bg-gradient-to-r from-indigo-600 to-purple-600 hover:scale-105 transform transition shadow-lg">Anterior</button>
+    <select id="exerciseSelect" class="bg-neutral-900 border border-neutral-700 text-white rounded px-3 py-2"></select>
+    <button id="nextBtn" class="px-4 py-2 rounded-lg bg-gradient-to-r from-purple-600 to-pink-600 hover:scale-105 transform transition shadow-lg">Siguiente</button>
+  </nav>
+
+  <script src="./main.js"></script>
+</body>
+</html>
